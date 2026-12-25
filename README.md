@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="pictures/header-dark.svg">
-  <img src="pictures/header-light.svg" width="100%" alt="I build AI that runs well on real hardware. Beside it, the name Mohanad with a thick shadow in shades of red.">
+  <source media="(prefers-color-scheme: dark)" srcset="pictures/mohanad-dark.svg">
+  <img src="pictures/mohanad-light.svg" width="100%" alt="I build AI that runs well on real hardware. Beside it, the name Mohanad with a thick shadow in shades of red.">
 </picture>
 
 I'm a Computer Engineering student at PSUT in Amman, Jordan. I train models, make them run fast on ordinary PCs, and turn them into apps people can use.
